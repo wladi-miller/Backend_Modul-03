@@ -1,0 +1,20 @@
+{
+  "name": "express_js",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsc && cp -r ./src/public/ ./dist/public/ && npx tsx src/index.ts",
+    "test": "npx tsc && node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "typescript": "^7.0.2"
+  }
+}
