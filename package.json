@@ -7,9 +7,9 @@
   "type": "module",
   "main": "index.ts",
   "scripts": {
-    "build:prod": "npm install && npx tsc",
+    "build:prod": "npx tsc && node -e \"require('node:fs').cpSync('src/public', 'dist/public', { recursive: true })\"",
     "start:prod": "node dist/index.js",
-    "start": "npx tsc && cp -r ./src/public/ ./dist/public/ && npx tsx src/index.ts",
+    "start": "npx tsc && node -e \"require('node:fs').cpSync('src/public', 'dist/public', { recursive: true })\" && npx tsx src/index.ts",
     "test": "npx tsc && node --test test/*.test.js"
   },
   "dependencies": {
